@@ -1,0 +1,9 @@
+[package]
+name = "robotscheck"
+version = "0.1.0"
+edition = "2021"
+description = "Ask a robots.txt file whether a crawler, including the AI ones, may fetch a URL."
+license = "MIT"
+repository = "https://github.com/zips/robotscheck"
+
+[dependencies]
